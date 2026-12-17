@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | Product Inventory</title>
+
+    <link rel="stylesheet" href="libraries/bootstrap/bootstrap.min.css">
+</head>
+
+<body class="bg-light">
+
+    <div class="container min-vh-100 d-flex justify-content-center align-items-center">
+
+        <div class="card shadow-lg border-0 rounded-4 p-4" style="width: 100%; max-width: 420px;">
+
+            <div class="text-center mb-4">
+                <h2 class="fw-bold text-primary">Product Inventory</h2>
+                <p class="text-secondary">Admin Login Portal</p>
+            </div>
+
+            <form id="loginForm">
+
+                <div class="mb-3">
+                    <label for="email" class="form-label fw-semibold">Admin Email</label>
+                    <input type="email" class="form-control form-control-lg" id="email" placeholder="Enter admin email" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="password" class="form-label fw-semibold">Password</label>
+                    <input type="password" class="form-control form-control-lg" id="password" placeholder="Enter password" required>
+                </div>
+
+                <div id="loginMessage" class="alert d-none"></div>
+
+                <button type="submit" class="btn btn-primary btn-lg w-100" id="loginBtn">
+                    Login to Dashboard
+                </button>
+
+            </form>
+
+            <div class="text-center mt-4">
+                <small class="text-secondary">Secure Administrator Access</small>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="libraries/jquery/jquery.min.js"></script>
+    <script src="libraries/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="js/login.js"></script>
+
+</body>
+</html>

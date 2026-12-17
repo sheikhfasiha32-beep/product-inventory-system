@@ -1,0 +1,23 @@
+
+{
+  "name": "product-inventory-system",
+  "version": "1.0.0",
+  "description": "Product Inventory Management System using Bootstrap, jQuery, DataTables and Neon PostgreSQL",
+  "main": "api/products.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "copy-libraries": "node -e \"const fs=require('fs');const path=require('path');function cp(s,d){fs.mkdirSync(path.dirname(d),{recursive:true});fs.copyFileSync(s,d)}cp('node_modules/bootstrap/dist/css/bootstrap.min.css','public/libraries/bootstrap/bootstrap.min.css');cp('node_modules/bootstrap/dist/js/bootstrap.bundle.min.js','public/libraries/bootstrap/bootstrap.bundle.min.js');cp('node_modules/jquery/dist/jquery.min.js','public/libraries/jquery/jquery.min.js');cp('node_modules/datatables.net/js/dataTables.min.js','public/libraries/datatables/dataTables.min.js');cp('node_modules/datatables.net-bs5/js/dataTables.bootstrap5.min.js','public/libraries/datatables/dataTables.bootstrap5.min.js');cp('node_modules/datatables.net-bs5/css/dataTables.bootstrap5.min.css','public/libraries/datatables/dataTables.bootstrap5.min.css');console.log('Libraries copied successfully');\""
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0",
+    "bcryptjs": "^3.0.2",
+    "jose": "^6.1.0"
+  },
+  "devDependencies": {
+    "bootstrap": "^5.3.8",
+    "jquery": "^3.7.1",
+    "datatables.net": "^2.3.5",
+    "datatables.net-bs5": "^2.3.5",
+    "vercel": "^50.0.0"
+  }
+}
